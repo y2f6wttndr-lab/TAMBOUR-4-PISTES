@@ -1,0 +1,12 @@
+# dépendances et sorties de compilation
+node_modules/
+web/
+ios/
+build/
+out/
+.npm-cache/
+
+# divers
+.DS_Store
+Thumbs.db
+*.ipa

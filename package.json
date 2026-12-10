@@ -1,0 +1,22 @@
+{
+  "name": "tambour-4-pistes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TAMBOUR 4 PISTES — boîte à rythmes tactile 4 pistes pour iPad, compilable en IPA",
+  "license": "GPL-3.0-only",
+  "scripts": {
+    "verifier": "node outils/verifier.js",
+    "ipa": "bash scripts/build-ipa.sh"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/ios": "^8.0.0",
+    "audio-ios": "file:plugins/audio-ios"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
